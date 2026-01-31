@@ -1,0 +1,1 @@
+# Retail-Sales-Analytics-Platform-using-Snowflake-What-this-project-proves
